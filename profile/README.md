@@ -8,7 +8,6 @@
 | :--- | :--- | :--- |
 | **[6ubaaFP](https://github.com/SpidiBoostMods/6ubaaFP)** | Проверки игроков, инвентарей и регионов. AutoRG, баланс и журнал банов. | [Последний релиз](https://github.com/SpidiBoostMods/6ubaaFP/releases/latest) |
 | **[SpidiCard](https://github.com/SpidiBoostMods/SpidiCard)** | Поиск ключ-карт в инвентарях игроков. | [Последний релиз](https://github.com/SpidiBoostMods/SpidiCard/releases/latest) |
-| **[SpidiBan](https://github.com/SpidiBoostMods/SpidiBan)** | Списки игроков, выдача банов и проверка истории наказаний. | [Последний релиз](https://github.com/SpidiBoostMods/SpidiBan/releases/latest) |
 | **[MuhaShist](https://github.com/SpidiBoostMods/MuhaShist)** | Подсчёт качественных банов по истории ReallyWorld. Исходники открыты. | [Последний релиз](https://github.com/SpidiBoostMods/MuhaShist/releases/latest) |
 | **[LittlePet](https://github.com/SpidiBoostMods/LittlePet)** | Клиентские питомцы. | [Последний релиз](https://github.com/SpidiBoostMods/LittlePet/releases/latest) |
 
